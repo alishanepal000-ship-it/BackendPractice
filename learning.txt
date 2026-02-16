@@ -4,3 +4,7 @@ M= mongoDb (No SQL Database -- data always store in key value pair)
 E= Express (Server)
 R= React (Frontend--always client side)
 N= NodeJS (Backend Framework --Js language)
+
+
+schema= replica
+model=database ma kasar store garne herchha hola
