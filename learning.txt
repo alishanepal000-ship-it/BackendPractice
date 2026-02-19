@@ -8,3 +8,8 @@ N= NodeJS (Backend Framework --Js language)
 
 schema= replica
 model=database ma kasar store garne herchha hola
+
+
+falgun:4
+do product module like useMOdel.js  
+research molter, cloudev
